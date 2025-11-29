@@ -13,6 +13,8 @@ Permanent song ban-list to block specific tracks from ever being requested again
 
 Toggle Accepting Requests ON/OFF for breaks, downtime, or private sets.
 
+Ability for DJs to reorder the approved list.
+
 
 **✔️ Branding & Personalization**
 
