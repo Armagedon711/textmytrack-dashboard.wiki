@@ -48,7 +48,7 @@ A complete onboarding flow for first-time users.
 
 A redesigned Login/Signup experience that feels modern and professional.
 
-Removal of unnecessary UI clutter (like the old refresh button).
+~~Removal of unnecessary UI clutter (like the old refresh button).~~
 
 A polished public marketing website showcasing features, pricing, FAQs, and demo videos.
 
@@ -103,3 +103,4 @@ Apple Music playlists
 YouTube Music playlists
 
 Auto-generate a setlist after each event — perfect for sharing, reviewing, or promoting.
+***
