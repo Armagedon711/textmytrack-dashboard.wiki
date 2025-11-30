@@ -11,16 +11,16 @@ Permanent song ban-list to block specific tracks from ever being requested again
 
 “Auto-DJ” rules — create custom filters to auto-reject songs based on your preferences (genre, explicit content, spam behavior, etc.).
 
-Toggle Accepting Requests ON/OFF for breaks, downtime, or private sets.
+~~Toggle Accepting Requests ON/OFF for breaks, downtime, or private sets.~~
 
 Ability for DJs to reorder the approved list.
 
 
 **✔️ Branding & Personalization**
 
-Platform “Text Tags” such as
-“Text DJ Joey at (855) 710-5533”
-allowing DJs to brand their request line clearly.
+~~Platform “Text Tags” such as~~
+~~“Text DJ Joey at (855) 710-5533”~~
+~~allowing DJs to brand their request line clearly.~~
 
 Preferences like “Prefer official audio / lyric videos only” to improve video playback quality.
 
@@ -35,7 +35,7 @@ Full settings dashboard for managing:
 
 Billing & subscriptions
 
-DJ Tag customization
+~~DJ Tag customization~~
 
 Upgrades
 
