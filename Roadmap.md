@@ -86,6 +86,14 @@ Keeps the DJ focused while the AI handles guest chatter
 
 
 # 🔮 Future Updates (Post-Launch Vision)
+Games, Trivia etc.
+
+Giveaways
+
+Polls
+
+Raffles
+
 Event Campaigns & History
 
 Create Event Campaigns so DJs can group requests by event.
