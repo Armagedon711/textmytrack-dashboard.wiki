@@ -5,7 +5,7 @@ A clear look at what’s coming next as we build the smartest, most seamless DJ 
 # 🚀 Before Release: Core Launch Features
 **✔️ Request Management & Moderation**
 
-Ability for DJs to ban phone numbers instantly.
+~~Ability for DJs to ban phone numbers instantly.~~
 
 Permanent song ban-list to block specific tracks from ever being requested again.
 
@@ -13,7 +13,7 @@ Permanent song ban-list to block specific tracks from ever being requested again
 
 ~~Toggle Accepting Requests ON/OFF for breaks, downtime, or private sets.~~
 
-Ability for DJs to reorder the approved list.
+~~Ability for DJs to reorder the approved list.~~
 
 
 **✔️ Branding & Personalization**
