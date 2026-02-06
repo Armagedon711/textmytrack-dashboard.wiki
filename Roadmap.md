@@ -39,7 +39,7 @@ Billing & subscriptions
 
 Upgrades
 
-Custom tip/donation links
+~~Custom tip/donation links~~
 
 Platform preferences
 
